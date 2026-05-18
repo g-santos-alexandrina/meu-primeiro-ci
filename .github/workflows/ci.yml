@@ -1,0 +1,13 @@
+nome : meu primeiro pipeline CI
+on:
+ push:
+   branches: 
+   - main
+jobs:
+  verificar:
+     runs-on: ubuntu-latest
+     steps:
+       - name: baixar projeto
+         uses: actions/checkeout@v4
+      - name: mostrar mensagens 
+      run: echo "pipeline funcionando com sucesso "
